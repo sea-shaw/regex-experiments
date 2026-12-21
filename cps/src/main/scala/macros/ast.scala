@@ -4,7 +4,7 @@ import experiments.cps.macros.context.{JoinPoint, Progress}
 import experiments.cps.macros.stack.*
 import experiments.cps.macros.state.*
 import experiments.cps.macros.tape.*
-import experiments.cps.tidy.*
+import experiments.cps.macros.tidy.*
 import scala.quoted.{Expr, Quotes, Type}
 import scala.annotation.unused
 

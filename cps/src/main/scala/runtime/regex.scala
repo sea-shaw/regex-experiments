@@ -1,7 +1,7 @@
 package experiments.cps.runtime
 
 import experiments.cps.runtime.state.*
-import experiments.cps.tidy.*
+import experiments.cps.runtime.tidy.*
 import scala.annotation.unused
 
 object regex {

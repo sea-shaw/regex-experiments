@@ -2,7 +2,7 @@ package experiments.cps.macros
 
 import experiments.cps.macros.pos.Pos
 import experiments.cps.macros.stack.Code
-import experiments.cps.tidy.Tidy
+import experiments.cps.macros.tidy.Tidy
 import scala.quoted.{Expr, Quotes}
 
 object context {

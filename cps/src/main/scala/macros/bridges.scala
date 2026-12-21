@@ -3,7 +3,7 @@ package experiments.cps.macros
 import experiments.cps.macros.ast
 import experiments.cps.macros.ast.{Reg, RList, RNil}
 import experiments.cps.macros.config.Config
-import experiments.cps.tidy.*
+import experiments.cps.macros.tidy.*
 import parsley.templates.{PureParserBridge1, PureParserBridge2}
 import scala.quoted.Quotes
 

@@ -1,7 +1,7 @@
 package experiments.cps.macros
 
 import scala.quoted.{Expr, Type, Quotes}
-import experiments.cps.tidy.*
+import experiments.cps.macros.tidy.*
 
 object stack {
   sealed trait Stack[T <: Tuple]

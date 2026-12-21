@@ -2,7 +2,7 @@ package experiments.cps.macros
 
 import experiments.cps.macros.ast.Reg
 import experiments.cps.macros.config.Config
-import experiments.cps.tidy.Tidy
+import experiments.cps.macros.tidy.Tidy
 import parsley.{Failure, Success}
 import scala.quoted.{Expr, Quotes, Type, quotes}
 

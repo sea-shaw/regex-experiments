@@ -5,7 +5,7 @@ import experiments.cps.macros.context.{Ctx, JoinPoint, Progress}
 import experiments.cps.macros.pos.{Pos, PosExpr, PosInt}
 import experiments.cps.macros.stack.*
 import experiments.cps.macros.tape.*
-import experiments.cps.tidy.*
+import experiments.cps.macros.tidy.*
 import scala.annotation.tailrec
 import scala.quoted.{Expr, Quotes, Type}
 
