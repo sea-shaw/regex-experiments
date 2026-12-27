@@ -15,6 +15,7 @@ ThisBuild / scalacOptions ++= Seq(
   "-Wsafe-init",
   "-feature",
   "-explain-cyclic",
+  "-Xkind-projector:underscores",
   // "-Vprint:postInlining", // Enable and use `console` to better see generated code
   // "-Vprint:lambdaLift",
 )
