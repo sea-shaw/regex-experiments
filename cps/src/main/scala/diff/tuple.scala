@@ -13,6 +13,7 @@ object tuple {
 
   type HDiff[_ <: Tuple] = Tuple
   type HNil[T <: Tuple] = T
+  type HNonEmpty[_ <: Tuple] = NonEmptyTuple
   type HCons[A, F[_ <: Tuple] <: Tuple] = [T <: Tuple] =>> A *: F[T]
   type HConcat[F[_ <: Tuple] <: Tuple, G[_ <: Tuple] <: Tuple] = [T <: Tuple] =>> F[G[T]]
   type HOne[A] = [T <: Tuple] =>> A *: T
